@@ -1,0 +1,93 @@
+name: Build FitTrack Weekly APK
+
+on:
+  push:
+    branches:
+      - claude/fittrack-weekly-android-fklcun
+      - main
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Build Release APK
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.27.4'
+          channel: stable
+          cache: true
+
+      - name: Get dependencies
+        working-directory: fittrack_weekly
+        run: flutter pub get
+
+      - name: Generate localizations
+        working-directory: fittrack_weekly
+        run: flutter gen-l10n
+
+      - name: Analyze
+        working-directory: fittrack_weekly
+        run: flutter analyze --no-fatal-infos
+        continue-on-error: true
+
+      - name: Build debug APK
+        working-directory: fittrack_weekly
+        run: flutter build apk --debug --no-shrink
+
+      - name: Build release APK
+        working-directory: fittrack_weekly
+        run: flutter build apk --release --no-shrink
+
+      - name: Upload debug APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: fittrack-weekly-debug
+          path: fittrack_weekly/build/app/outputs/flutter-apk/app-debug.apk
+          retention-days: 30
+
+      - name: Upload release APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: fittrack-weekly-release
+          path: fittrack_weekly/build/app/outputs/flutter-apk/app-release.apk
+          retention-days: 30
+
+      - name: Create GitHub Release
+        if: github.ref == 'refs/heads/main'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0.0-${{ github.run_number }}
+          name: FitTrack Weekly v1.0.0 (Build ${{ github.run_number }})
+          body: |
+            ## FitTrack Weekly APK
+
+            Personal health & weight-loss companion app.
+
+            ### Features
+            - 7-day AI-generated meal plans with Russian/English recipes
+            - Home bodyweight workout plans for desk-job users
+            - Weight progress tracking with chart
+            - Smart notifications (meals, water, movement breaks, sleep, exercise)
+            - Bilingual UI: English & Russian
+            - 100% offline — no account required
+
+            ### Install
+            Download `fittrack-weekly-release.apk`, enable "Install from unknown sources" in Android settings, and install.
+          files: |
+            fittrack_weekly/build/app/outputs/flutter-apk/app-release.apk
+          draft: false
+          prerelease: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

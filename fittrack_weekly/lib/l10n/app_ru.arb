@@ -1,0 +1,201 @@
+{
+  "@@locale": "ru",
+
+  "appName": "FitTrack Weekly",
+  "language": "Язык",
+  "english": "Английский",
+  "russian": "Русский",
+
+  "onboarding_welcome": "Добро пожаловать в FitTrack Weekly",
+  "onboarding_subtitle": "Ваш личный помощник по здоровью",
+  "onboarding_start": "Начать",
+  "onboarding_next": "Далее",
+  "onboarding_back": "Назад",
+  "onboarding_finish": "Завершить настройку",
+
+  "profile_title": "Ваш профиль",
+  "profile_currentWeight": "Текущий вес (кг)",
+  "profile_targetWeight": "Целевой вес (кг)",
+  "profile_height": "Рост (см)",
+  "profile_age": "Возраст",
+  "profile_gender": "Пол",
+  "profile_male": "Мужской",
+  "profile_female": "Женский",
+  "profile_activityLevel": "Уровень активности",
+  "profile_sedentary": "Сидячий образ жизни",
+  "profile_light": "Лёгкая активность (1-3 дня/нед.)",
+  "profile_moderate": "Умеренная активность (3-5 дней/нед.)",
+  "profile_active": "Высокая активность (6-7 дней/нед.)",
+  "profile_wakeTime": "Время подъёма",
+  "profile_sleepTime": "Время сна",
+  "profile_workStart": "Начало работы/учёбы",
+  "profile_workEnd": "Конец работы/учёбы",
+
+  "home_title": "Сегодня",
+  "home_calories": "Калории",
+  "home_remaining": "осталось",
+  "home_consumed": "потреблено",
+  "home_water": "Водный баланс",
+  "home_glasses": "стаканов",
+  "home_addWater": "Добавить стакан",
+  "home_exercise": "Упражнения на сегодня",
+  "home_sleep": "Сон",
+  "home_recommended": "Рекомендуется",
+  "home_checklist": "Дневной чеклист",
+  "home_meals_done": "Питание соблюдено",
+  "home_exercise_done": "Упражнения выполнены",
+  "home_water_done": "Водный баланс",
+  "home_sleep_done": "Хороший сон",
+  "home_greeting_morning": "Доброе утро!",
+  "home_greeting_afternoon": "Добрый день!",
+  "home_greeting_evening": "Добрый вечер!",
+  "home_daily_goal": "Дневная цель",
+  "home_steps_goal": "Цель по шагам",
+
+  "meals_title": "План питания",
+  "meals_breakfast": "Завтрак",
+  "meals_lunch": "Обед",
+  "meals_dinner": "Ужин",
+  "meals_snack": "Перекус",
+  "meals_calories": "ккал",
+  "meals_protein": "Белки",
+  "meals_carbs": "Углеводы",
+  "meals_fat": "Жиры",
+  "meals_prepTime": "Время приготовления",
+  "meals_minutes": "мин",
+  "meals_ingredients": "Ингредиенты",
+  "meals_instructions": "Приготовление",
+  "meals_regenerate": "Другой вариант",
+  "meals_grocery": "Список покупок",
+  "meals_weeklyPlan": "План на неделю",
+  "meals_day_mon": "Понедельник",
+  "meals_day_tue": "Вторник",
+  "meals_day_wed": "Среда",
+  "meals_day_thu": "Четверг",
+  "meals_day_fri": "Пятница",
+  "meals_day_sat": "Суббота",
+  "meals_day_sun": "Воскресенье",
+  "meals_today": "Сегодня",
+  "meals_generatePlan": "Создать план питания",
+  "meals_regeneratePlan": "Пересоздать план",
+
+  "exercise_title": "Упражнения",
+  "exercise_workout": "Тренировка на сегодня",
+  "exercise_steps": "Цель по шагам",
+  "exercise_stepsToday": "{count} шагов сегодня",
+  "@exercise_stepsToday": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "exercise_duration": "Длительность",
+  "exercise_sets": "Подходы",
+  "exercise_reps": "Повторения",
+  "exercise_rest": "Отдых",
+  "exercise_seconds": "сек",
+  "exercise_movement": "Перерывы для движения",
+  "exercise_movementDesc": "Вставайте и делайте растяжку каждый час",
+  "exercise_start": "Начать тренировку",
+  "exercise_complete": "Отметить выполненным",
+  "exercise_completed": "Тренировка завершена!",
+  "exercise_walking": "Ежедневная ходьба",
+  "exercise_walkingMin": "{min} минут ходьбы",
+  "@exercise_walkingMin": {
+    "placeholders": {
+      "min": {"type": "int"}
+    }
+  },
+
+  "progress_title": "Прогресс",
+  "progress_weight": "Динамика веса",
+  "progress_logWeight": "Записать вес",
+  "progress_currentWeight": "Сейчас: {kg} кг",
+  "@progress_currentWeight": {
+    "placeholders": {
+      "kg": {"type": "double"}
+    }
+  },
+  "progress_targetWeight": "Цель: {kg} кг",
+  "@progress_targetWeight": {
+    "placeholders": {
+      "kg": {"type": "double"}
+    }
+  },
+  "progress_lost": "Сброшено: {kg} кг",
+  "@progress_lost": {
+    "placeholders": {
+      "kg": {"type": "double"}
+    }
+  },
+  "progress_toGo": "Осталось: {kg} кг",
+  "@progress_toGo": {
+    "placeholders": {
+      "kg": {"type": "double"}
+    }
+  },
+  "progress_weeklyAdherence": "Соблюдение за неделю",
+  "progress_mealsFollowed": "Питание",
+  "progress_exerciseDone": "Упражнения",
+  "progress_waterIntake": "Вода",
+  "progress_sleepConsistency": "Сон",
+  "progress_enterWeight": "Введите ваш вес (кг)",
+  "progress_save": "Сохранить",
+  "progress_noData": "Нет данных. Запишите первый вес!",
+  "progress_weeklySummary": "Итоги недели",
+
+  "settings_title": "Настройки",
+  "settings_language": "Язык",
+  "settings_profile": "Редактировать профиль",
+  "settings_notifications": "Уведомления",
+  "settings_notif_meals": "Напоминания о еде",
+  "settings_notif_water": "Напоминания о воде",
+  "settings_notif_movement": "Перерывы для движения",
+  "settings_notif_sleep": "Напоминание о сне",
+  "settings_notif_exercise": "Напоминание об упражнениях",
+  "settings_notif_weighin": "Еженедельное взвешивание",
+  "settings_about": "О приложении",
+  "settings_version": "Версия 1.0.0",
+
+  "notif_breakfast_title": "Время завтрака!",
+  "notif_breakfast_body": "Не пропускайте завтрак — он задаёт тон всему дню.",
+  "notif_lunch_title": "Время обеда!",
+  "notif_lunch_body": "Время подкрепиться. Придерживайтесь плана питания.",
+  "notif_dinner_title": "Время ужина!",
+  "notif_dinner_body": "Наслаждайтесь здоровым ужином. Следите за порциями.",
+  "notif_snack_title": "Время перекуса",
+  "notif_snack_body": "Время для здорового перекуса. Избегайте фастфуда.",
+  "notif_water_title": "Выпейте воды!",
+  "notif_water_body": "Оставайтесь гидратированы. Выпейте стакан воды.",
+  "notif_movement_title": "Встаньте и разомнитесь!",
+  "notif_movement_body": "Вы слишком долго сидите. Встаньте и потянитесь 2 минуты.",
+  "notif_sleep_title": "Скоро спать",
+  "notif_sleep_body": "Начинайте готовиться ко сну. До отбоя 30 минут.",
+  "notif_exercise_title": "Время тренироваться!",
+  "notif_exercise_body": "Ваша тренировка ждёт. Всего 15-20 минут!",
+  "notif_weighin_title": "Еженедельное взвешивание",
+  "notif_weighin_body": "Пора взвеситься. Отслеживайте свой прогресс!",
+
+  "nav_home": "Главная",
+  "nav_meals": "Питание",
+  "nav_exercise": "Упражнения",
+  "nav_progress": "Прогресс",
+  "nav_settings": "Настройки",
+
+  "bmr_label": "БОО",
+  "tdee_label": "Суточная норма",
+  "deficit_label": "Дефицит",
+  "target_calories": "Целевые калории",
+  "macros_title": "Суточные макросы",
+
+  "error_required": "Это поле обязательно",
+  "error_invalid_number": "Введите корректное число",
+  "save": "Сохранить",
+  "cancel": "Отмена",
+  "confirm": "Подтвердить",
+  "delete": "Удалить",
+  "edit": "Редактировать",
+  "done": "Готово",
+  "close": "Закрыть",
+  "grams": "г",
+  "kg": "кг"
+}
