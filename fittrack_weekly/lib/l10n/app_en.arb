@@ -1,0 +1,201 @@
+{
+  "@@locale": "en",
+
+  "appName": "FitTrack Weekly",
+  "language": "Language",
+  "english": "English",
+  "russian": "Russian",
+
+  "onboarding_welcome": "Welcome to FitTrack Weekly",
+  "onboarding_subtitle": "Your personal health companion",
+  "onboarding_start": "Get Started",
+  "onboarding_next": "Next",
+  "onboarding_back": "Back",
+  "onboarding_finish": "Finish Setup",
+
+  "profile_title": "Your Profile",
+  "profile_currentWeight": "Current Weight (kg)",
+  "profile_targetWeight": "Target Weight (kg)",
+  "profile_height": "Height (cm)",
+  "profile_age": "Age",
+  "profile_gender": "Gender",
+  "profile_male": "Male",
+  "profile_female": "Female",
+  "profile_activityLevel": "Activity Level",
+  "profile_sedentary": "Sedentary (desk job)",
+  "profile_light": "Light (1-3 days/week)",
+  "profile_moderate": "Moderate (3-5 days/week)",
+  "profile_active": "Active (6-7 days/week)",
+  "profile_wakeTime": "Wake-up Time",
+  "profile_sleepTime": "Bedtime",
+  "profile_workStart": "Work/Study Start",
+  "profile_workEnd": "Work/Study End",
+
+  "home_title": "Today",
+  "home_calories": "Calories",
+  "home_remaining": "remaining",
+  "home_consumed": "consumed",
+  "home_water": "Water Intake",
+  "home_glasses": "glasses",
+  "home_addWater": "Add Glass",
+  "home_exercise": "Today's Exercise",
+  "home_sleep": "Sleep",
+  "home_recommended": "Recommended",
+  "home_checklist": "Daily Checklist",
+  "home_meals_done": "Meals followed",
+  "home_exercise_done": "Exercise done",
+  "home_water_done": "Water intake",
+  "home_sleep_done": "Good sleep",
+  "home_greeting_morning": "Good morning!",
+  "home_greeting_afternoon": "Good afternoon!",
+  "home_greeting_evening": "Good evening!",
+  "home_daily_goal": "Daily Goal",
+  "home_steps_goal": "Steps Goal",
+
+  "meals_title": "Meal Plan",
+  "meals_breakfast": "Breakfast",
+  "meals_lunch": "Lunch",
+  "meals_dinner": "Dinner",
+  "meals_snack": "Snack",
+  "meals_calories": "kcal",
+  "meals_protein": "Protein",
+  "meals_carbs": "Carbs",
+  "meals_fat": "Fat",
+  "meals_prepTime": "Prep time",
+  "meals_minutes": "min",
+  "meals_ingredients": "Ingredients",
+  "meals_instructions": "Instructions",
+  "meals_regenerate": "Regenerate Meal",
+  "meals_grocery": "Grocery List",
+  "meals_weeklyPlan": "Weekly Plan",
+  "meals_day_mon": "Monday",
+  "meals_day_tue": "Tuesday",
+  "meals_day_wed": "Wednesday",
+  "meals_day_thu": "Thursday",
+  "meals_day_fri": "Friday",
+  "meals_day_sat": "Saturday",
+  "meals_day_sun": "Sunday",
+  "meals_today": "Today",
+  "meals_generatePlan": "Generate Meal Plan",
+  "meals_regeneratePlan": "Regenerate Plan",
+
+  "exercise_title": "Exercise",
+  "exercise_workout": "Today's Workout",
+  "exercise_steps": "Step Goal",
+  "exercise_stepsToday": "{count} steps today",
+  "@exercise_stepsToday": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "exercise_duration": "Duration",
+  "exercise_sets": "Sets",
+  "exercise_reps": "Reps",
+  "exercise_rest": "Rest",
+  "exercise_seconds": "sec",
+  "exercise_movement": "Movement Breaks",
+  "exercise_movementDesc": "Stand up and stretch every hour",
+  "exercise_start": "Start Workout",
+  "exercise_complete": "Mark Complete",
+  "exercise_completed": "Workout Completed!",
+  "exercise_walking": "Daily Walking",
+  "exercise_walkingMin": "{min} minutes of walking",
+  "@exercise_walkingMin": {
+    "placeholders": {
+      "min": {"type": "int"}
+    }
+  },
+
+  "progress_title": "Progress",
+  "progress_weight": "Weight Progress",
+  "progress_logWeight": "Log Weight",
+  "progress_currentWeight": "Current: {kg} kg",
+  "@progress_currentWeight": {
+    "placeholders": {
+      "kg": {"type": "double"}
+    }
+  },
+  "progress_targetWeight": "Target: {kg} kg",
+  "@progress_targetWeight": {
+    "placeholders": {
+      "kg": {"type": "double"}
+    }
+  },
+  "progress_lost": "Lost: {kg} kg",
+  "@progress_lost": {
+    "placeholders": {
+      "kg": {"type": "double"}
+    }
+  },
+  "progress_toGo": "To go: {kg} kg",
+  "@progress_toGo": {
+    "placeholders": {
+      "kg": {"type": "double"}
+    }
+  },
+  "progress_weeklyAdherence": "Weekly Adherence",
+  "progress_mealsFollowed": "Meals",
+  "progress_exerciseDone": "Exercise",
+  "progress_waterIntake": "Water",
+  "progress_sleepConsistency": "Sleep",
+  "progress_enterWeight": "Enter your weight (kg)",
+  "progress_save": "Save",
+  "progress_noData": "No weight data yet. Log your first weight!",
+  "progress_weeklySummary": "Weekly Summary",
+
+  "settings_title": "Settings",
+  "settings_language": "Language",
+  "settings_profile": "Edit Profile",
+  "settings_notifications": "Notifications",
+  "settings_notif_meals": "Meal Reminders",
+  "settings_notif_water": "Water Reminders",
+  "settings_notif_movement": "Movement Breaks",
+  "settings_notif_sleep": "Bedtime Reminder",
+  "settings_notif_exercise": "Exercise Reminder",
+  "settings_notif_weighin": "Weekly Weigh-in",
+  "settings_about": "About",
+  "settings_version": "Version 1.0.0",
+
+  "notif_breakfast_title": "Breakfast Time!",
+  "notif_breakfast_body": "Don't skip breakfast — it sets the tone for the day.",
+  "notif_lunch_title": "Lunch Time!",
+  "notif_lunch_body": "Time to refuel. Stick to your meal plan.",
+  "notif_dinner_title": "Dinner Time!",
+  "notif_dinner_body": "Enjoy a healthy dinner. Keep portions in check.",
+  "notif_snack_title": "Snack Time",
+  "notif_snack_body": "Healthy snack time. Avoid junk food.",
+  "notif_water_title": "Drink Water!",
+  "notif_water_body": "Stay hydrated. Time for a glass of water.",
+  "notif_movement_title": "Move & Stretch!",
+  "notif_movement_body": "You've been sitting too long. Stand up and stretch for 2 minutes.",
+  "notif_sleep_title": "Bedtime Soon",
+  "notif_sleep_body": "Start winding down. Bedtime in 30 minutes.",
+  "notif_exercise_title": "Time to Exercise!",
+  "notif_exercise_body": "Your daily workout is waiting. 15-20 minutes is all you need.",
+  "notif_weighin_title": "Weekly Weigh-in",
+  "notif_weighin_body": "It's time for your weekly weight check. Track your progress!",
+
+  "nav_home": "Home",
+  "nav_meals": "Meals",
+  "nav_exercise": "Exercise",
+  "nav_progress": "Progress",
+  "nav_settings": "Settings",
+
+  "bmr_label": "BMR",
+  "tdee_label": "Daily Need",
+  "deficit_label": "Deficit",
+  "target_calories": "Target Calories",
+  "macros_title": "Daily Macros",
+
+  "error_required": "This field is required",
+  "error_invalid_number": "Please enter a valid number",
+  "save": "Save",
+  "cancel": "Cancel",
+  "confirm": "Confirm",
+  "delete": "Delete",
+  "edit": "Edit",
+  "done": "Done",
+  "close": "Close",
+  "grams": "g",
+  "kg": "kg"
+}
